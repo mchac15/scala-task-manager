@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "/home/matheo/.local/share/coursier/bin/.scala-cli.aux",
+    "bsp",
+    "--json-options",
+    "/home/matheo/EPFL/Ma1/expense-tracker/src/main/scala/.scala-build/ide-options-v2.json",
+    "--json-launcher-options",
+    "/home/matheo/EPFL/Ma1/expense-tracker/src/main/scala/.scala-build/ide-launcher-options.json",
+    "--envs-file",
+    "/home/matheo/EPFL/Ma1/expense-tracker/src/main/scala/.scala-build/ide-envs.json",
+    "/home/matheo/EPFL/Ma1/expense-tracker/src/main/scala"
+  ],
+  "version": "1.9.1",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}
